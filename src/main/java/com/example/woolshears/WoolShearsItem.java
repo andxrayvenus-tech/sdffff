@@ -59,7 +59,7 @@ public class WoolShearsItem extends ShearsItem {
             BlockState cs = world.getBlockState(current);
             if (cs.isIn(BlockTags.WOOL)) {
                 world.breakBlock(current, true, miner);
-                stack.damage(1, miner, e -> e.sendToolBreakStatus(EquipmentSlot.MAINHAND));
+                stack.damage(1, miner, EquipmentSlot.MAINHAND);
                 broken++;
             }
         }
