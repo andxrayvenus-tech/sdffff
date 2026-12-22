@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "woolshears",
+  "version": "${version}",
+  "name": "Wool Shears",
+  "description": "Шерстяные ножницы: одним кликом ломают всю связанную шерсть вокруг.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.woolshears.WoolShearsMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
